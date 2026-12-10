@@ -1,5 +1,9 @@
 # Twinfield web services manuals
 
+[![License](https://img.shields.io/github/license/solvebeam/twinfield-manuals)](LICENSE)
+
+**See also:** [twinfield-wsdl](https://github.com/solvebeam/twinfield-wsdl) · [Twinfield API documentation](https://developers.twinfield.com/documentation/api/) · [twinfield-php](https://github.com/solvebeam/twinfield-php) · [twinfield-js](https://github.com/solvebeam/twinfield-js)
+
 Old manuals of the Twinfield web services, kept for reference. They describe the XML web services (ProcessXml) and some classic SOAP services, often with more detail than the current documentation.
 
 They can be outdated. The [Twinfield API documentation](https://developers.twinfield.com/documentation/api/) is leading, and where live responses differ from the documentation the SDKs follow the live responses: see [Differences with the documentation](https://php.twinfield.solvebeam.com/guides/documentation-differences/). For the current service definitions, see the WSDL files in [twinfield-wsdl](https://github.com/solvebeam/twinfield-wsdl).
